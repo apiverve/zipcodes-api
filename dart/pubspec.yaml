@@ -1,0 +1,16 @@
+name: apiverve_zipcodes
+description: "Zip Codes Lookup finds all postal codes within a city or resolves a code to its city and state, in the US by default and in about 120 more countries with the country parameter. Every US ZIP returns its primary county. Paid plans add the county and state FIPS codes, every county a ZIP crosses, the time zone, coordinates and the distance to a second code."
+version: 1.2.7
+homepage: https://apiverve.com/marketplace/zipcodes?utm_source=dart&utm_medium=referral&utm_content=homepage
+repository: https://github.com/apiverve/zipcodes-api/tree/main/dart
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: ^1.1.0
+  http_parser: ^4.0.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
