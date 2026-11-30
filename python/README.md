@@ -1,7 +1,7 @@
 Zip Codes Lookup API
 ============
 
-Zip Codes Lookup finds all postal codes within a US city or resolves a five-digit ZIP code to its city and state. Every ZIP also returns its primary county. Paid plans add the county and state FIPS codes, every county a ZIP crosses with its land share, the IANA time zone, geographic coordinates and the distance from the ZIP to a second ZIP.
+Zip Codes Lookup finds all postal codes within a city or resolves a code to its city and state, in the US by default and in about 120 more countries with the country parameter. Every US ZIP returns its primary county. Paid plans add the county and state FIPS codes, every county a ZIP crosses, the time zone, coordinates and the distance to a second code.
 
 
 [![PyPI version](https://img.shields.io/pypi/v/apiverve-zipcodeslookup.svg)](https://pypi.org/project/apiverve-zipcodeslookup/)
@@ -45,6 +45,7 @@ api = ZipcodesAPIClient("[YOUR_API_KEY]")
 
 query = {
     "zip": "64082",
+    "country": "GB",
     "distanceTo": "64106"
 }
 
@@ -86,6 +87,7 @@ Using the API client, you can perform requests to the API.
 ```python
 query = {
     "zip": "64082",
+    "country": "GB",
     "distanceTo": "64106"
 }
 ```
@@ -155,6 +157,7 @@ api = ZipcodesAPIClient("[YOUR_API_KEY]")
 
 query = {
     "zip": "64082",
+    "country": "GB",
     "distanceTo": "64106"
 }
 
@@ -179,6 +182,7 @@ api = ZipcodesAPIClient("[YOUR_API_KEY]")
 
 query = {
     "zip": "64082",
+    "country": "GB",
     "distanceTo": "64106"
 }
 
@@ -216,6 +220,7 @@ from apiverve_zipcodeslookup.apiClient import ZipcodesAPIClient, ZipcodesAPIClie
 
 query = {
     "zip": "64082",
+    "country": "GB",
     "distanceTo": "64106"
 }
 
@@ -245,6 +250,7 @@ api = ZipcodesAPIClient("[YOUR_API_KEY]", debug=True)
 
 query = {
     "zip": "64082",
+    "country": "GB",
     "distanceTo": "64106"
 }
 
@@ -263,6 +269,7 @@ api = ZipcodesAPIClient("[YOUR_API_KEY]")
 
 query = {
     "zip": "64082",
+    "country": "GB",
     "distanceTo": "64106"
 }
 

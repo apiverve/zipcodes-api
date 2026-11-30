@@ -24,8 +24,9 @@ class ValidationError(ZipcodesAPIClientError):
 class ZipcodesAPIClient:
     # Validation rules for parameters (generated from schema)
     VALIDATION_RULES = {
-        "zip": {"type": "string", "required": True, "minLength": 5, "maxLength": 5},
-        "distanceTo": {"type": "string", "required": False, "minLength": 5, "maxLength": 5}
+        "zip": {"type": "string", "required": True, "minLength": 3, "maxLength": 10},
+        "country": {"type": "string", "required": False, "minLength": 2, "maxLength": 2},
+        "distanceTo": {"type": "string", "required": False, "minLength": 3, "maxLength": 10}
     }
 
     # Format validation patterns
