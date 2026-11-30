@@ -16,6 +16,7 @@ const api = new zipcodesAPI({
 // Example query
 var query = {
   zip: "64082",
+  country: "GB",
   distanceTo: "64106"
 };
 

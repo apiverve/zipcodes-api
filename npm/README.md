@@ -1,6 +1,6 @@
 # Zip Codes Lookup API
 
-Zip Codes Lookup finds all postal codes within a US city or resolves a five-digit ZIP code to its city and state. Every ZIP also returns its primary county. Paid plans add the county and state FIPS codes, every county a ZIP crosses with its land share, the IANA time zone, geographic coordinates and the distance from the ZIP to a second ZIP.
+Zip Codes Lookup finds all postal codes within a city or resolves a code to its city and state, in the US by default and in about 120 more countries with the country parameter. Every US ZIP returns its primary county. Paid plans add the county and state FIPS codes, every county a ZIP crosses, the time zone, coordinates and the distance to a second code.
 
 [![npm version](https://img.shields.io/npm/v/@apiverve/zipcodes.svg)](https://www.npmjs.com/package/@apiverve/zipcodes)
 
@@ -58,6 +58,7 @@ Using the API is simple. All you have to do is make a request. The API will retu
 ```javascript
 var query = {
   zip: "64082",
+  country: "GB",
   distanceTo: "64106"
 };
 
@@ -79,6 +80,7 @@ You can also use promises to make requests. The API returns a promise that you c
 ```javascript
 var query = {
   zip: "64082",
+  country: "GB",
   distanceTo: "64106"
 };
 
@@ -101,6 +103,7 @@ You can also use async/await to make requests. The API returns a promise that yo
 async function makeRequest() {
     var query = {
   zip: "64082",
+  country: "GB",
   distanceTo: "64106"
 };
 
