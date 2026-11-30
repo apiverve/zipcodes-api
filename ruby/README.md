@@ -1,6 +1,6 @@
 # Zip Codes Lookup API - Ruby Gem
 
-Zip Codes Lookup finds all postal codes within a US city or resolves a five-digit ZIP code to its city and state. Every ZIP also returns its primary county. Paid plans add the county and state FIPS codes, every county a ZIP crosses with its land share, the IANA time zone, geographic coordinates and the distance from the ZIP to a second ZIP.
+Zip Codes Lookup finds all postal codes within a city or resolves a code to its city and state, in the US by default and in about 120 more countries with the country parameter. Every US ZIP returns its primary county. Paid plans add the county and state FIPS codes, every county a ZIP crosses, the time zone, coordinates and the distance to a second code.
 
 ## Installation
 
@@ -37,6 +37,7 @@ client = APIVerve::Zipcodes::Client.new(api_key: "YOUR_API_KEY")
 # Make a request
 response = client.execute({
   zip: "64082",
+  country: "GB",
   distanceTo: "64106"
 })
 
@@ -49,7 +50,7 @@ puts response
 
 ```ruby
 begin
-  response = client.execute({ zip: "64082", distanceTo: "64106" })
+  response = client.execute({ zip: "64082", country: "GB", distanceTo: "64106" })
   puts response["data"]
 rescue APIVerve::Zipcodes::ValidationError => e
   puts "Validation error: #{e.errors.join(', ')}"
