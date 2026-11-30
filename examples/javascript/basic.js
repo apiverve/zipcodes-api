@@ -15,7 +15,8 @@ async function callZipCodesLookupAPI() {
   try {
     // Query parameters
     const params &#x3D; new URLSearchParams({
-            zip: &#x27;64082&#x27;
+            zip: &#x27;64082&#x27;,
+            country: &#x27;GB&#x27;
         });
 
     const response = await fetch(`${API_URL}?${params}`, {

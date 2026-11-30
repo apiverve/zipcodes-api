@@ -15,6 +15,7 @@ public class BasicExample {
             // Query parameters
             Map&lt;String, Object&gt; parameters &#x3D; new HashMap&lt;&gt;();
         parameters.put(&quot;zip&quot;, &quot;64082&quot;);
+        parameters.put(&quot;country&quot;, &quot;GB&quot;);
 
             // Execute the API request
             APIResponse response = client.execute(parameters);

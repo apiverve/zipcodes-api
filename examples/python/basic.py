@@ -18,7 +18,7 @@ def call_zipcodes_api():
     """
     try:
         # Query parameters
-        params &#x3D; {&#x27;zip&#x27;: &#x27;64082&#x27;}
+        params &#x3D; {&#x27;zip&#x27;: &#x27;64082&#x27;, &#x27;country&#x27;: &#x27;GB&#x27;}
 
         headers = {
             'x-api-key': API_KEY

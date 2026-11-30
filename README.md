@@ -1,6 +1,6 @@
 # [Zip Codes Lookup API](https://apiverve.com/marketplace/zipcodes?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Zip Codes Lookup finds all postal codes within a US city or resolves a five-digit ZIP code to its city and state. Every ZIP also returns its primary county. Paid plans add the county and state FIPS codes, every county a ZIP crosses with its land share, the IANA time zone, geographic coordinates and the distance from the ZIP to a second ZIP.
+Zip Codes Lookup finds all postal codes within a city or resolves a code to its city and state, in the US by default and in about 120 more countries with the country parameter. Every US ZIP returns its primary county. Paid plans add the county and state FIPS codes, every county a ZIP crosses, the time zone, coordinates and the distance to a second code.
 
 The Zip Codes Lookup API provides a simple, reliable way to integrate zip codes lookup functionality into your applications. Built for developers who need production-ready zip codes lookup capabilities without the complexity of building from scratch.
 
@@ -31,7 +31,8 @@ The Zip Codes Lookup API provides a simple, reliable way to integrate zip codes 
 async function callZipCodesLookupAPI() {
     try {
         const params = new URLSearchParams({
-            zip: '64082'
+            zip: '64082',
+            country: 'GB'
         });
 
         const response = await fetch(`https://api.apiverve.com/v1/zipcodes?${params}`, {
@@ -54,7 +55,7 @@ callZipCodesLookupAPI();
 ### Using cURL
 
 ```bash
-curl -X GET "https://api.apiverve.com/v1/zipcodes?zip=64082" \
+curl -X GET "https://api.apiverve.com/v1/zipcodes?zip=64082&country=GB" \
   -H "x-api-key: YOUR_API_KEY_HERE"
 ```
 
