@@ -1,7 +1,7 @@
 Zip Codes Lookup API
 ============
 
-Zip Codes Lookup finds all postal codes within a US city or resolves a five-digit ZIP code to its city and state. Every ZIP also returns its primary county. Paid plans add the county and state FIPS codes, every county a ZIP crosses with its land share, the IANA time zone, geographic coordinates and the distance from the ZIP to a second ZIP.
+Zip Codes Lookup finds all postal codes within a city or resolves a code to its city and state, in the US by default and in about 120 more countries with the country parameter. Every US ZIP returns its primary county. Paid plans add the county and state FIPS codes, every county a ZIP crosses, the time zone, coordinates and the distance to a second code.
 
 
 [![NuGet version](https://img.shields.io/nuget/v/APIVerve.API.ZipCodesLookup.svg)](https://www.nuget.org/packages/APIVerve.API.ZipCodesLookup)
@@ -61,6 +61,7 @@ class Program
 
         var queryOptions = new ZipCodesLookupQueryOptions {
             Zip = "64082",
+            Country = "GB",
             DistanceTo = "64106"
         };
 
@@ -126,6 +127,7 @@ public class Example
 
         var queryOptions = new ZipCodesLookupQueryOptions {
             Zip = "64082",
+            Country = "GB",
             DistanceTo = "64106"
         };
 
@@ -159,6 +161,7 @@ public class Example
 
         var queryOptions = new ZipCodesLookupQueryOptions {
             Zip = "64082",
+            Country = "GB",
             DistanceTo = "64106"
         };
 
@@ -197,6 +200,7 @@ public class Example
 
         var queryOptions = new ZipCodesLookupQueryOptions {
             Zip = "64082",
+            Country = "GB",
             DistanceTo = "64106"
         };
 
@@ -254,6 +258,7 @@ public class Example
 
         var queryOptions = new ZipCodesLookupQueryOptions {
             Zip = "64082",
+            Country = "GB",
             DistanceTo = "64106"
         };
 
@@ -296,6 +301,7 @@ apiClient.AddCustomHeader("X-Request-ID", Guid.NewGuid().ToString());
 
 var queryOptions = new ZipCodesLookupQueryOptions {
     Zip = "64082",
+    Country = "GB",
     DistanceTo = "64106"
 };
 
@@ -323,6 +329,7 @@ apiClient.SetLogger(message =>
 
 var queryOptions = new ZipCodesLookupQueryOptions {
     Zip = "64082",
+    Country = "GB",
     DistanceTo = "64106"
 };
 
@@ -342,6 +349,7 @@ apiClient.SetRetryDelay(1500);        // Wait 1.5 seconds between retries (defau
 
 var queryOptions = new ZipCodesLookupQueryOptions {
     Zip = "64082",
+    Country = "GB",
     DistanceTo = "64106"
 };
 
@@ -355,6 +363,7 @@ The API client implements `IDisposable` for proper resource cleanup:
 ```csharp
 var queryOptions = new ZipCodesLookupQueryOptions {
     Zip = "64082",
+    Country = "GB",
     DistanceTo = "64106"
 };
 

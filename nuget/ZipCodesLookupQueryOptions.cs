@@ -11,13 +11,19 @@ namespace APIVerve.API.ZipCodesLookup
     public class ZipCodesLookupQueryOptions
     {
         /// <summary>
-        /// The zip code for which you want to get the data
+        /// The ZIP or postal code to look up. US: ZIP+4 (64082-1234) and ZIPs that lost their leading zero in a spreadsheet (2134 for 02134) are accepted. Elsewhere, spaces and hyphens are optional (SW1A 1AA or SW1A1AA)
         /// </summary>
         [JsonProperty("zip")]
         public string Zip { get; set; }
 
         /// <summary>
-        /// A second US ZIP code; adds a distance object with the straight-line distance between the two ZIP centroids
+        /// Two-letter ISO country code for a postal code outside the US (GB, FR, DE, IN, JP...). Leave it out, or pass US, for the US ZIP lookup
+        /// </summary>
+        [JsonProperty("country")]
+        public string Country { get; set; }
+
+        /// <summary>
+        /// A second ZIP or postal code in the same country; adds a distance object with the straight-line distance between the two centroids
         /// </summary>
         [JsonProperty("distanceTo")]
         public string DistanceTo { get; set; }
