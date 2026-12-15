@@ -234,6 +234,7 @@ A real response from the Zip Codes Lookup API:
         "landShare": 0.0923
       }
     ],
+    "zipType": "standard",
     "distance": {
       "zipcode": "64106",
       "city": "Kansas City",

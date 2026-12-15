@@ -37,7 +37,9 @@ paths:
             The ZIP or postal code to look up. US: ZIP+4 (64082-1234) and ZIPs
             that lost their leading zero in a spreadsheet (2134 for 02134) are
             accepted. Elsewhere, spaces and hyphens are optional (SW1A 1AA or
-            SW1A1AA)
+            SW1A1AA); a full Canadian, Dutch or Irish code (M5V 3L9, 1012 JS,
+            D02 X285) resolves to its published first part and is flagged
+            approximate
           example: '64082'
         - name: country
           in: query
@@ -95,6 +97,7 @@ paths:
                     - name: Cass County
                       fips: '29037'
                       landShare: 0.0923
+                  zipType: standard
                   distance:
                     zipcode: '64106'
                     city: Kansas City
