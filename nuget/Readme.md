@@ -406,6 +406,7 @@ using (var apiClient = new ZipCodesLookupAPIClient("[YOUR_API_KEY]"))
         "landShare": 0.0923
       }
     ],
+    "zipType": "standard",
     "distance": {
       "zipcode": "64106",
       "city": "Kansas City",

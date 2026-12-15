@@ -65,6 +65,9 @@ namespace APIVerve.API.ZipCodesLookup
         [JsonProperty("counties")]
         public County[] Counties { get; set; }
 
+        [JsonProperty("zipType")]
+        public string ZipType { get; set; }
+
         [JsonProperty("distance")]
         public Distance Distance { get; set; }
     }
