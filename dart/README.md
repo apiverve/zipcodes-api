@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_zipcodes: ^1.2.7
+  apiverve_zipcodes: ^1.2.8
 ```
 
 Then run:
@@ -76,6 +76,7 @@ void main() async {
         "landShare": 0.0923
       }
     ],
+    "zipType": "standard",
     "distance": {
       "zipcode": "64106",
       "city": "Kansas City",

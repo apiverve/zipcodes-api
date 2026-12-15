@@ -67,6 +67,7 @@ class ZipcodesData {
   String? countyFips;
   String? stateFips;
   List<ZipcodesDataCountiesItem>? counties;
+  String? zipType;
   ZipcodesDataDistance? distance;
 
   ZipcodesData({
@@ -81,6 +82,7 @@ class ZipcodesData {
     this.countyFips,
     this.stateFips,
     this.counties,
+    this.zipType,
     this.distance,
   });
 
@@ -96,6 +98,7 @@ class ZipcodesData {
       countyFips: json['countyFips'],
       stateFips: json['stateFips'],
       counties: (json['counties'] as List?)?.map((e) => ZipcodesDataCountiesItem.fromJson(e)).toList(),
+      zipType: json['zipType'],
       distance: json['distance'] != null ? ZipcodesDataDistance.fromJson(json['distance']) : null,
     );
 }
