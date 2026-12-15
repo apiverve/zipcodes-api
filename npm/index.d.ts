@@ -36,6 +36,7 @@ declare module '@apiverve/zipcodes' {
       countyFIPS: null | string;
       stateFIPS:  null | string;
       counties:   County[];
+      zipType:    null | string;
       distance:   Distance;
   }
   
